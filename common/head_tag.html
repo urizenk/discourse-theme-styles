@@ -1,0 +1,19 @@
+<script type="text/discourse-plugin" version="0.8">
+  api.decorateCookedElement((elem) => {
+    elem.querySelectorAll("a").forEach((link) => {
+      // 排除内部链接和特定类名的链接
+        link.target = "_blank";
+        link.rel = "noopener noreferrer";
+    });
+  }, { id: "auto-new-tabs" });
+</script>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1XVVJ95V92"></script>
+<meta name="google-site-verification" content="SXrzJ9Qknoz10Zpwo9sgrB5JX1mbLnTT_Eq-E5r9n3s" />
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-1XVVJ95V92');
+</script>

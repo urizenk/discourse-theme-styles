@@ -1,0 +1,424 @@
+
+
+/* 若为移动端中间搜索框 */
+@media screen and (max-width: 768px) {
+  .search-menu {
+    display: none !important;
+  }
+}
+/* 移动导航菜单到右上角 */
+// .header-buttons {
+//   position: absolute;
+//   right: 20px;
+//   top: 10px;
+// }
+
+/* 调整 Logo 和标题位置 */
+.d-header {
+  position: relative;
+}
+
+.d-header .header-title {
+  margin-left: 20px;
+}
+
+// code by kop
+.featured-topic-wrapper {
+  .featured-topics {
+    .featured-topic {
+      h3 {
+        a {
+          word-break: break-all;
+        }
+      }
+      
+    }
+  }
+}
+
+
+
+// code by luke
+#main-outlet-wrapper{
+    margin-top: 0;
+    #main-outlet{
+        box-shadow: none;
+        background: none;
+        padding: 0;
+    }
+}
+.custom-category-boxes:not(.above-discovery-categories-outlet) .category-box .category-box-inner .category-logo{
+    width: 132px!important;
+    height: 132px!important;
+}
+.d-header .title #site-logo{
+    max-height: none!important;
+}
+.footer-message { display: none; }
+.powered-by-discourse  { display: none; }
+.welcome-banner { display: none; }
+// .category-boxes-with-topics { display: none; }
+
+// /* 仅隐藏首页的 list-controls */
+// featured-homepage-topics .list-controls {
+//   display: none !important;
+// }
+
+/* 隐藏图片悬停时的尺寸提示 */
+.lightbox-wrapper .meta {
+  display: none !important;
+}
+//img[title] {
+ // pointer-events: none !important; /* 阻止悬停事件 */
+//}
+// .sidebar-wrapper {
+//     display: none;
+// }
+// .nav-item_latest {
+//     display: none !important;
+// }
+// #main-outlet-wrapper{
+//     max-width:1500px;
+// }
+
+// :root{
+//     --d-max-width:1500px;
+//     --d-min-width:1500px;
+// }
+
+// #main-outlet{
+//     max-width:1500px;
+//     min-width:1500px;
+// }
+// .d-header .wrap{
+//     max-width:1900px !important;
+//     min-width:1900px !important;
+
+// }
+
+.featured-categories__heading {
+    display: none !important;
+}
+
+.featured-categories__category-container{
+    border: 0px !important;
+}
+
+// #main-outlet-wrapper{
+//     margin-top: 1em !important;
+// }
+
+// body.has-sidebar-page .wrap{
+//     max-width: unset !important;
+// }
+
+.before-header-panel-outlet+.panel{
+    margin-left: auto !important;
+}
+.topic-excerpt{
+    display:none !important;
+}
+
+.btn.btn-icon-text.post-action-menu__reply.reply.create.fade-out.btn-flat{
+    background-color:#fb9f6b!important;
+}
+
+.control-label.alt-placeholder{
+    display:none !important;
+}
+
+@media (max-width: 767px) {
+    .notification-banner{
+        max-height: 26vh;
+    }
+    .custom-header-links {
+        display: none;
+    }
+    .select-kit.dropdown-select-box.period-chooser .period-chooser-header h2.selected-name .top-date-string {
+        font-size: var(--font-down-2);
+    }
+    .nav-pills {
+        flex-wrap: wrap;
+    }
+    .lightbox-wrapper img {
+        max-width: 100%;
+    }
+    .breadcrumbs__links {
+        white-space: nowrap;
+        overflow-x: scroll;
+    }
+    .category-logo.aspect-image {
+        float: none;
+    }
+    .category-heading {
+        font-size: var(--font-0);
+    }
+    .category-heading p {
+        font-size: var(--font-up-1);
+    }
+    .custom-big-carousel {
+        min-height: 130px!important;    
+    }
+    //.tns-item {
+    //    min-height: 130px!important;
+    //}
+    .custom-big-carousel-main-content {
+        height: 230px;
+        position: relative;
+    }
+    .custom-big-carousel .custom-big-carousel-content {
+        align-items: flex-start!important;
+        padding: 30px 5px 5px!important;
+    }
+    .custom-big-carousel .custom-big-carousel-content h2 {
+        font-size: 1.5em!important;
+    }
+    .custom-big-carousel .custom-big-carousel-text-link p {
+        margin: 8px 0;
+        //font-size: 0.75em!important;
+    }
+    .custom-big-carousel-main-content .btn {
+        width: 150px !important;
+        max-width: 150px!important;
+        position: absolute;
+        bottom: 4px;
+        left: calc(50% - 75px);
+        // padding: 0.3em;
+    }
+    .custom-big-carousel .custom-big-carousel-inner-wrap {
+        padding: 0!important;
+    }
+    .small-action .small-action-desc {
+        width: calc(100vw - 1.54em);
+    }
+}
+.custom-header-links .headerLink a {
+    font-size: var(--font-0);
+    white-space: nowrap;
+}
+.has-sidebar-page .custom-header-links .headerLink a{
+    font-size: var(--font-up-1);
+    white-space: nowrap;
+}
+
+.btn.no-text.btn-icon.toolbar-link.addimg_ui_button{
+    display:none !important;
+}
+
+.about__admins{
+    display:none !important;
+}
+
+.about__moderators{
+    display:none !important;
+}
+
+.custom-big-carousel .custom-big-carousel-inner-wrap .btn-primary{
+    background: linear-gradient(to right, #fdbf50, #ff8200);
+    border: none;
+}
+
+.regular a:after{
+    display:none !important;
+}
+.about__stats,.about__activities,.about__right-side h3{
+    display:none !important;
+}
+
+// ==========================================
+// 左侧导航栏优化
+// ==========================================
+
+// 隐藏不需要的区域
+.sidebar-section[data-section-name="categories"],
+.sidebar-section[data-section-name="tags"],
+.sidebar-section[data-section-name="messages"],
+.sidebar-section[data-section-name="chat-channels"],
+.sidebar-section[data-section-name="chat-dms"],
+.sidebar-section[data-section-name="user-threads"] {
+  display: none !important;
+}
+
+// 美化边栏布局
+.sidebar-wrapper .sidebar-sections {
+  padding: 16px;
+  
+  .sidebar-section {
+    margin-bottom: 20px;
+    padding-bottom: 16px;
+    border-bottom: 1px solid var(--primary-low);
+    
+    &:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+    }
+    
+    .sidebar-section-header-wrapper {
+      margin-bottom: 10px;
+      
+      .sidebar-section-header-text {
+        font-weight: 600;
+        font-size: 13px;
+        color: var(--primary);
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+      }
+    }
+    
+    .sidebar-section-link-wrapper {
+      margin: 4px 0;
+    }
+    
+    .sidebar-section-link {
+      padding: 10px 14px;
+      border-radius: 8px;
+      transition: all 0.2s ease;
+      
+      &:hover {
+        background: var(--tertiary-low);
+        transform: translateX(4px);
+      }
+      
+      &.active {
+        background: var(--tertiary);
+        color: #fff;
+        
+        .d-icon,
+        .sidebar-section-link-prefix {
+          color: #fff;
+        }
+      }
+    }
+  }
+}
+
+// ==========================================
+// 帖子三列网格布局
+// ==========================================
+
+.topic-list {
+  .topic-list-header {
+    display: none !important;
+  }
+  
+  .topic-list-body {
+    display: grid !important;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    border: none !important;
+  }
+  
+  .topic-list-item {
+    display: flex !important;
+    flex-direction: column;
+    background: var(--secondary);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+    transition: all 0.3s ease;
+    border: 1px solid var(--primary-low);
+    height: auto !important;
+    min-height: 200px;
+    
+    &:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+      border-color: var(--tertiary);
+    }
+    
+    // 隐藏表格列
+    .posters,
+    .posts,
+    .views,
+    .activity,
+    .topic-list-data:not(.main-link) {
+      display: none !important;
+    }
+    
+    .main-link {
+      flex: 1;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      width: 100% !important;
+      
+      .link-top-line {
+        margin-bottom: 10px;
+        
+        .title {
+          font-size: 15px;
+          font-weight: 600;
+          line-height: 1.5;
+          color: var(--primary);
+          display: -webkit-box;
+          -webkit-line-clamp: 2;
+          -webkit-box-orient: vertical;
+          overflow: hidden;
+          
+          &:hover {
+            color: var(--tertiary);
+          }
+        }
+      }
+      
+      .link-bottom-line {
+        margin-top: auto;
+        
+        .badge-wrapper {
+          .badge-category__name {
+            font-size: 12px;
+          }
+        }
+      }
+    }
+    
+    // 缩略图样式
+    .topic-thumbnail {
+      width: 100%;
+      height: 160px;
+      overflow: hidden;
+      
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.3s ease;
+      }
+      
+      &:hover img {
+        transform: scale(1.05);
+      }
+    }
+  }
+}
+
+// 响应式布局
+@media (max-width: 1200px) {
+  .topic-list .topic-list-body {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .topic-list .topic-list-body {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  
+  .topic-list .topic-list-item {
+    min-height: 160px;
+    
+    .main-link {
+      padding: 12px;
+      
+      .link-top-line .title {
+        font-size: 13px;
+      }
+    }
+    
+    .topic-thumbnail {
+      height: 120px;
+    }
+  }
+}
